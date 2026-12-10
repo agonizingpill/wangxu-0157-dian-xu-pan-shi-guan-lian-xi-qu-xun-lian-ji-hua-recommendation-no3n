@@ -4,4 +4,6 @@ A client posts a JSON object with `role` and `password` to `/session`. Send the 
 
 Supply an `Idempotency-Key` for a mutation that may be retried. The same operation, role and body return the stored result. Reusing the key with a different body returns 409. An operation that fails rolls back its mutation and its reply record.
 
+The same guarantee holds without a key for 场次领位: a member checks in at most once per shift. A retry from the other desk returns the first seat record instead of taking a second place.
+
 `GET /health` checks the database connection without requiring a session. Request bodies are limited to 256 KiB. Keep session responses out of logs.
