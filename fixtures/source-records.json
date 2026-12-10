@@ -1,0 +1,85 @@
+[
+  [
+    "open-zone",
+    {
+      "record_id": "z1",
+      "name": "弧墙",
+      "area": "slab",
+      "capacity": 8,
+      "status": "open"
+    }
+  ],
+  [
+    "open-zone",
+    {
+      "record_id": "z2",
+      "name": "直墙",
+      "area": "vertical",
+      "capacity": 8,
+      "status": "open"
+    }
+  ],
+  [
+    "set-route",
+    {
+      "record_id": "r1",
+      "zone_id": "z1",
+      "move": "balance",
+      "grade": 2,
+      "color": "blue",
+      "status": "ready"
+    }
+  ],
+  [
+    "set-route",
+    {
+      "record_id": "r2",
+      "zone_id": "z1",
+      "move": "footwork",
+      "grade": 1,
+      "color": "green",
+      "status": "ready"
+    }
+  ],
+  [
+    "set-route",
+    {
+      "record_id": "r3",
+      "zone_id": "z2",
+      "move": "reach",
+      "grade": 3,
+      "color": "blue",
+      "status": "ready"
+    }
+  ],
+  [
+    "enroll",
+    {
+      "record_id": "m1",
+      "nickname": "南芒",
+      "min_grade": 1,
+      "max_grade": 3,
+      "preferred": "balance"
+    }
+  ],
+  [
+    "log-practice",
+    {
+      "record_id": "p1",
+      "member_id": "m1",
+      "route_id": "r1",
+      "day": 8,
+      "outcome": "completed"
+    }
+  ],
+  [
+    "request-plan",
+    {
+      "record_id": "s1",
+      "member_id": "m1",
+      "day": 9,
+      "limit_count": 3,
+      "rotation": "varied"
+    }
+  ]
+]
